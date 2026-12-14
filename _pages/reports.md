@@ -27,6 +27,7 @@ permalink: /reports/
 * Report 15 - July 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR15-Standardized-Formats.pdf)
 * Report 16 – December 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR16-Standardized-Formats.pdf)
 * Report 17 - July 17, 2026 - [PDF](/innovation/resources/reports/Clerk-QR17-Standardized-Formats.pdf)
+* Report 18 – October 30, 2026 - [PDF](/innovation/resources/reports/Clerk-QR18-Standardized-Formats.pdf)
 
 ### Comparative Print Suite  
 * Initial Report - Required by Section 502 of House Resolution 756 of the 116th Congress - [PDF](https://usgpo.github.io/innovation/resources/reports/Clerk-Initial-Comparative-Print-Project.pdf)  
@@ -48,6 +49,7 @@ permalink: /reports/
 * Report 16 - July 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR16-Comparative-Print-Project.pdf)
 * Report 17 – December 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR17-Comparative-Print-Project.pdf)
 * Report 18 - July 17, 2026 - [PDF](/innovation/resources/reports/Clerk-QR18-Comparative-Print-Project.pdf)
+* Report 19 - October 30, 2026 - [PDF](/innovation/resources/reports/Clerk-QR19-Comparative-Print.pdf)
   
 ### Committee Votes and Tools  
 * Initial Report - Required by Section 504 of House Resolution 756 of the 116th Congress - [PDF](https://usgpo.github.io/innovation/resources/reports/Clerk-Initial-Committee-Votes.pdf)  
@@ -68,6 +70,7 @@ permalink: /reports/
 * Report 15 - July 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR15-Committee-Votes.pdf)
 * Report 16 - December 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR16-Committee-Votes.pdf)
 * Report 17 - July 17, 2026 - [PDF](/innovation/resources/reports/Clerk-QR17-Committee-Votes.pdf)
+* Report 18 - October 30, 2026 - [PDF](/innovation/resources/reports/Clerk-QR18-Committee-Votes-Tools.pdf)
   
 ### Unique IDs for Reports Filed by Registered Lobbyists  
 * Initial Report - Required by Section 505 of House Resolution 756 of the 116th Congress - [PDF](https://usgpo.github.io/innovation/resources/reports/Clerk-Initial-Unique-ID.pdf)  
@@ -88,6 +91,7 @@ permalink: /reports/
 * Report 15 - July 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR15-Unique-ID.pdf)
 * Report 16 - December 15, 2025 - [PDF](/innovation/resources/reports/Clerk-QR16-Unique-ID.pdf)
 * Report 17 - July 17, 2026 - [PDF](/innovation/resources/reports/Clerk-QR17-Unique-ID.pdf)
+* Report 18 - October 30, 2026 - [PDF](/innovation/resources/reports/Clerk-QR18-Unique-ID.pdf)
 
 ### Database on Expiration Dates for Authorized Federal Programs  
 * Initial Report - Required by Section 503 of House Resolution 756 of the 116th Congress - [PDF](https://usgpo.github.io/innovation/resources/reports/Clerk-Initial-Program-Authorization.pdf)  
